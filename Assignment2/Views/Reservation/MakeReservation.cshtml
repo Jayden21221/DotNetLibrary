@@ -1,0 +1,41 @@
+@model Assignment2.Models.ReservationViewModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Make a Reservation</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+<div class="container mt-5">
+    <h1>Make a Reservation</h1>
+    <form asp-action="Create" method="post">
+        <input type="hidden" asp-for="RestaurantId" value="@ViewBag.RestaurantId" />
+
+        <div class="form-group">
+            <label asp-for="ReservationDate" class="control-label"></label>
+            <input asp-for="ReservationDate" class="form-control" type="datetime-local" />
+            <span asp-validation-for="ReservationDate" class="text-danger"></span> <!-- This will show the error message -->
+        </div>
+
+        <div class="form-group">
+            <label asp-for="NumberOfPeople" class="control-label"></label>
+            <input asp-for="NumberOfPeople" class="form-control" type="number" min="1" />
+            <span asp-validation-for="NumberOfPeople" class="text-danger"></span> <!-- Field-specific error -->
+        </div>
+
+        <input type="hidden" asp-for="UserId" value="@ViewBag.UserId" />
+
+        <div class="form-group">
+            <button type="submit" class="btn btn-primary">Reserve</button>
+        </div>
+    </form>
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

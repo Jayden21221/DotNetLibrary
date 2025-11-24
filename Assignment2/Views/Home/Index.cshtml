@@ -1,0 +1,96 @@
+﻿@model IEnumerable<Assignment2.Models.Restaurant>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Restaurants - Assignment2</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
+    <style>
+        body {
+            background-color: #f8f9fa; /* Light background for contrast */
+            font-family: 'Arial', sans-serif; /* Clean font */
+        }
+
+        .container {
+            margin-top: 30px; /* Space above container */
+        }
+
+        .restaurant-card {
+            border: 1px solid #ddd; /* Light gray border */
+            border-radius: 10px; /* More rounded corners */
+            overflow: hidden; /* Ensure content doesn't overflow */
+            margin: 15px; /* Increased margin between cards */
+            text-align: center; /* Center text */
+            transition: transform 0.2s, box-shadow 0.2s; /* Animation effect */
+            background-color: white; /* White background for cards */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+        }
+
+        .restaurant-card:hover {
+            transform: scale(1.05); /* Scale effect on hover */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Darker shadow on hover */
+        }
+
+        .restaurant-image {
+            width: 100%; /* Full width */
+            height: 200px; /* Fixed height for images */
+            object-fit: cover; /* Cover image aspect ratio */
+            border-top-left-radius: 10px; /* Rounded corners on top */
+            border-top-right-radius: 10px; /* Rounded corners on top */
+        }
+
+        .restaurant-name {
+            font-weight: bold; /* Bold restaurant name */
+            font-size: 1.5em; /* Increased font size */
+            margin: 10px 0; /* Margin around name */
+            color: #333; /* Darker text for contrast */
+        }
+
+        .restaurant-location, .restaurant-cuisine {
+            margin: 5px 0; /* Margin around location and cuisine */
+            color: #555; /* Slightly lighter color for readability */
+        }
+
+        .show-details-button {
+            margin: 15px 0; /* Margin around the button */
+            padding: 10px 20px; /* Padding for better button size */
+            background-color: #007bff; /* Bootstrap primary color */
+            color: white; /* White text color */
+            border-radius: 5px; /* Rounded button corners */
+            transition: background-color 0.3s; /* Transition for hover effect */
+        }
+
+        .show-details-button:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+    </style>
+</head>
+<body>
+<header>
+    <!-- Your navigation here -->
+</header>
+<div class="container">
+    <h1 class="text-center mb-4">Restaurants</h1>
+    <div class="row">
+        @foreach (var restaurant in Model)
+        {
+        <div class="col-md-4"> <!-- 3 columns per row -->
+            <div class="restaurant-card">
+                <img src="~/@restaurant.ImagePath" alt="@restaurant.Name" class="restaurant-image" />
+                <div class="restaurant-name">@restaurant.Name</div>
+                <div class="restaurant-cuisine">@restaurant.Cuisine</div>
+                <div class="restaurant-location">@restaurant.Location</div>
+                <a href="@Url.Action("Details", "Restaurants", new { id = restaurant.RestaurantId })" class="btn show-details-button">Show Details</a>
+            </div>
+        </div>
+        }
+    </div>
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

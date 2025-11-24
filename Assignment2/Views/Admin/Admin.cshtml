@@ -1,0 +1,58 @@
+@model IEnumerable<Assignment2.Models.Reservation>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Reservations</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+<div class="container mt-5">
+    <h2 class="mb-4">All Reservations</h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <table class="table table-bordered table-striped">
+            <thead class="thead-dark">
+            <tr>
+                <th>Reservation ID</th>
+                <th>Restaurant Name</th>
+                <th>Reservation Date</th>
+                <th>Number of People</th>
+                <th>User ID</th>
+                <th></th>
+                <th></th>
+            </tr>
+            </thead>
+            <tbody>
+            @foreach (var reservation in Model)
+            {
+                <tr>
+                    <td>@reservation.ReservationId</td>
+                    <td>@reservation.Restaurant.Name</td>
+                    <td>@reservation.ReservationDate.ToString("g")</td>
+                    <td>@reservation.NumberOfPeople</td>
+                    <td>@reservation.UserId</td>
+                    <td><a asp-controller="Reservation" asp-action="UpdateReservation" asp-route-id="@reservation.ReservationId" class="btn btn-warning">Change Time</a></td>
+                    <td><a asp-controller="Reviews" asp-action="WholeReview" asp-route-RestaurantId="@reservation.RestaurantId" class="btn btn-success">See Whole Review</a></td>
+
+                </tr>
+            }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <div class="alert alert-warning" role="alert">
+            No reservations found.
+        </div>
+    }
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+@model Assignment2.Models.Restaurant
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@Model?.Name - Customer Reviews</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .reviews-section {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .restaurant-name {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            color: #007bff;
+        }
+        .review-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #f9f9f9;
+        }
+        .review-rating {
+            font-size: 1.2rem;
+            color: #ffcc00;
+        }
+        .review-text {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="reviews-section">
+        <div class="restaurant-name">@Model?.Name</div>
+        <h2>Customer Reviews</h2>
+        @if (Model?.Reviews != null && Model.Reviews.Any())
+        {
+            @foreach (var review in Model.Reviews)
+            {
+                <div class="review-card">
+                    <div class="review-rating">
+                        Rating: @review?.Rating / 5
+                        @for (int i = 0; i < review?.Rating; i++)
+                        {
+                            <span class="fa fa-star"></span>
+                        }
+                        @for (int i = 0; i < (5 - review?.Rating); i++)
+                        {
+                            <span class="fa fa-star-o"></span>
+                        }
+                    </div>
+                    <div class="review-text">@review?.Content</div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-center">No reviews available for this restaurant.</p>
+        }
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

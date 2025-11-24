@@ -1,0 +1,293 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/obj/Debug/net8.0/scopedcss/projectbundle/Assignment2.bundle.scp.css",
+      "PackagePath": "staticwebassets/Assignment2.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/background.jpg",
+      "PackagePath": "staticwebassets/background.jpg"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/restaurant1.jpeg",
+      "PackagePath": "staticwebassets/restaurant1.jpeg"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/restaurant2.jpeg",
+      "PackagePath": "staticwebassets/restaurant2.jpeg"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/restaurant3.jpeg",
+      "PackagePath": "staticwebassets/restaurant3.jpeg"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/restaurant4.jpeg",
+      "PackagePath": "staticwebassets/restaurant4.jpeg"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/restaurant5.jpeg",
+      "PackagePath": "staticwebassets/restaurant5.jpeg"
+    },
+    {
+      "Id": "/Users/seotaejun/Desktop/UTS/dotnetClass/Assignment2/Assignment2/wwwroot/restaurant6.jpeg",
+      "PackagePath": "staticwebassets/restaurant6.jpeg"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Assignment2.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Assignment2.props",
+      "PackagePath": "build\\Assignment2.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Assignment2.props",
+      "PackagePath": "buildMultiTargeting\\Assignment2.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Assignment2.props",
+      "PackagePath": "buildTransitive\\Assignment2.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

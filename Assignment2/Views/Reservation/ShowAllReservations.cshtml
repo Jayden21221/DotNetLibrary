@@ -1,0 +1,38 @@
+@model IEnumerable<Assignment2.Models.Reservation>
+
+<h2>All Reservations</h2>
+
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>Restaurant Name</th> <!-- Show Restaurant Name -->
+        <th>Restaurant Location</th> <!-- Show Restaurant Location -->
+        <th>User ID</th>
+        <th>Reservation Time</th>
+        <th>Guests</th>
+        <th></th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var reservation in Model)
+    {
+    <tr>
+        <td>@reservation.Restaurant?.Name</td> <!-- Display restaurant name -->
+        <td>@reservation.Restaurant?.Location</td> <!-- Display restaurant location -->
+        <td>@reservation.UserId</td>
+        <td>@reservation.ReservationDate</td>
+        <td>@reservation.NumberOfPeople</td>
+        <td>
+            @if (reservation.ReservationDate < DateTime.Now)
+            {
+                <a href="@Url.Action("CreateReview", "Reviews", new { restaurantId = reservation.RestaurantId })" class="btn btn-success">Make Review</a>
+            }
+            else
+            {
+                <a asp-action="UpdateReservation" asp-route-id="@reservation.ReservationId" class="btn btn-warning">Change Time</a>
+            }
+        </td>
+    </tr>
+    }
+    </tbody>
+</table>

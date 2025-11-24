@@ -1,0 +1,111 @@
+@model Assignment2.Models.LoginViewModel
+
+@{
+Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Reservation - Login</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url('@Url.Content("~/background.jpg")');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        .login-container {
+            background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent background */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .login-container h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .login-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        .login-container button {
+            width: 100%;
+            padding: 12px;
+            background-color: #d9534f; /* Restaurant red theme */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .login-container button:hover {
+            background-color: #c9302c;
+        }
+        .login-container p {
+            margin-top: 10px;
+            color: #555;
+        }
+        .login-container a {
+            color: #d9534f;
+            text-decoration: none;
+        }
+        .login-container a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+<div class="login-container">
+    <h2>Login to Reserve a Table</h2>
+    
+    <form method="post" asp-action="Login">
+        <div>
+            <label for="Email">Email</label>
+            <input type="email" id="Email" name="Email" placeholder="Enter your email" value="@Model?.Email" required />
+        </div>
+        <div>
+            <label for="Password">Password</label>
+            <input type="password" id="Password" name="Password" placeholder="Enter your password" required />
+            
+            @Html.ValidationMessageFor(model => model.Password)
+        </div>
+        
+        <!-- Display the validation summary for general errors -->
+        <div>
+            @if (ViewData.ModelState.IsValid == false)
+            {
+            foreach (var modelState in ViewData.ModelState.Values)
+            {
+            foreach (var error in modelState.Errors)
+            {
+            <p style="color: red">@error.ErrorMessage</p>
+            }
+            }
+            }
+        </div>
+        
+        <div>
+            <button type="submit">Login</button>
+        </div>
+    </form>
+</div>
+</body>
+</html>

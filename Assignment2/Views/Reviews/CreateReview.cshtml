@@ -1,0 +1,56 @@
+@model Assignment2.Models.ReviewModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Leave a Review</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
+</head>
+<body>
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card mt-5">
+                <div class="card-header">
+                    <h2>Leave a Review for @Model.RestaurantName</h2> <!-- You can customize this to show restaurant name -->
+                </div>
+                <div class="card-body">
+                    <form asp-action="CreateReview" method="post">
+                        <div class="form-group">
+                            <label for="Rating">Rating</label>
+                            <select class="form-control" asp-for="Rating" required>
+                                <option value="1">1 - Very Poor</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="3">3 - Average</option>
+                                <option value="4">4 - Good</option>
+                                <option value="5">5 - Excellent</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label for="Content">Review</label>
+                            <textarea class="form-control" asp-for="Content" rows="4" required></textarea>
+                        </div>
+
+                        <input type="hidden" asp-for="RestaurantId" />
+                        <input type="hidden" asp-for="UserId" value="@ViewBag.UserId" />
+                        <input type="hidden" asp-for="RestaurantName" />
+
+                        <div class="form-group mt-4">
+                            <button type="submit" class="btn btn-primary">Submit Review</button>
+                            <a class="btn btn-secondary" asp-area="" asp-controller="Reservation" asp-action="ShowAllReservations">Cancel</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
